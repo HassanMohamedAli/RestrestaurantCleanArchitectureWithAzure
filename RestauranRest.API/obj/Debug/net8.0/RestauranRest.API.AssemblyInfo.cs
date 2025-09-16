@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestauranRest.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba50d0f388cc1521f84252e30a39cea47f2b0b0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestauranRest.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestauranRest.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
